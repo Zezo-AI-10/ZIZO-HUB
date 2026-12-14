@@ -40,37 +40,63 @@
 }
 
 html[data-theme="light"] {
-  --bg-page: #f4f6fa;
+  --bg-page: #f3f6fb;
   --bg-surface: #ffffff;
   --bg-card: #ffffff;
-  --bg-card-alt: #f8fafc;
-  --bg-input: #eef2f7;
-  --border: #cbd5e1;
-  --border-gold: rgba(180, 120, 12, 0.45);
+  --bg-card-alt: #edf3fa;
+  --bg-input: #f8fafd;
+  --border: #9fbce0;
+  --border-gold: #3b6ea5;
   --text-main: #0f172a;
   --text-muted: #475569;
-  --text-soft: #334155;
-  --gold: #b45309;
-  --gold-strong: #92400e;
-  --gold-soft: rgba(217, 119, 6, 0.11);
-  --blue: #0284c7;
-  --blue-soft: rgba(2, 132, 199, 0.1);
+  --text-soft: #1e293b;
+  --gold: #124178;
+  --gold-strong: #0d325e;
+  --gold-soft: #eaf2fb;
+  --blue: #1e56a0;
+  --blue-soft: #e8f1fb;
   --green: #047857;
-  --green-soft: rgba(4, 120, 87, 0.1);
+  --green-soft: #ecfdf5;
   --red: #be123c;
-  --red-soft: rgba(190, 18, 60, 0.1);
-  --shadow: 0 6px 22px rgba(15, 23, 42, 0.08);
-  --svg-card: #f8fafc;
-  --svg-border: #cbd5e1;
+  --red-soft: #fff1f2;
+  --shadow: 0 4px 16px rgba(18, 65, 120, 0.08);
+  --svg-card: #ffffff;
+  --svg-border: #3b6ea5;
   --svg-ink: #0f172a;
   --svg-muted: #475569;
-  --svg-gold: #b45309;
-  --svg-blue: #0284c7;
+  --svg-gold: #c27803;
+  --svg-blue: #124178;
   --svg-green: #047857;
   --svg-red: #be123c;
-  --svg-fill-soft: #e2e8f0;
-  --svg-fill-gold: rgba(217, 119, 6, 0.18);
+  --svg-fill-soft: #e6eff8;
+  --svg-fill-gold: rgba(234, 179, 8, 0.22);
 }
+html[data-theme="light"] .topbar { border-bottom: 2.5px solid #d49b1a; background: #ffffff; }
+html[data-theme="light"] .lec-hero { background: #ffffff; border: 1.5px solid #3b6ea5; border-bottom: 3px solid #d49b1a; }
+html[data-theme="light"] .lec-hero h2, html[data-theme="light"] .card-title, html[data-theme="light"] .brand-titles h1 { color: #124178; }
+html[data-theme="light"] .card, html[data-theme="light"] .sheet-q-card, html[data-theme="light"] .mcq-card, html[data-theme="light"] .sidebar { border: 1.5px solid #8ab0da; background: #ffffff; }
+html[data-theme="light"] .sheet-q-head { background: #124178; color: #ffffff; border-bottom: 2px solid #d49b1a; }
+html[data-theme="light"] .sheet-q-head strong { color: #ffffff !important; }
+html[data-theme="light"] .sheet-tag { background: #d49b1a; color: #ffffff; }
+html[data-theme="light"] .step-badge { background: #eaf2fb; color: #124178; border: 1px solid #3b6ea5; }
+html[data-theme="light"] .sec-tab.active, html[data-theme="light"] .f-chip.active, html[data-theme="light"] .m-pill.active, html[data-theme="light"] .ctrl-btn.gold, html[data-theme="light"] .nav-btn.active { background: #124178; color: #ffffff; border-color: #124178; }
+html[data-theme="light"] .nav-btn.active .nav-badge { background: #d49b1a; color: #ffffff; border-color: #d49b1a; }
+html[data-theme="light"] .en-block { background: #f8fafd; border: 1px solid #cbd5e1; border-left: 4px solid #3b6ea5; color: #0f172a; }
+html[data-theme="light"] .ar-block { background: #eaf2fb; border: 1px solid #b8d0eb; border-right: 4px solid #124178; color: #0f172a; }
+html[data-theme="light"] .formula-box, html[data-theme="light"] .sketch-guide { background: #fef9c3; border: 1px solid #eab308; border-right: 4px solid #d49b1a; color: #713f12; }
+html[data-theme="light"] .oral-alert { background: #fff1f2; border: 1px solid #fecdd3; border-right: 4px solid #be123c; color: #0f172a; }
+html[data-theme="light"] .hint-alert { background: #eaf2fb; border: 1px solid #9fbce0; border-right: 4px solid #124178; color: #0f172a; }
+html[data-theme="light"] code { background: #eef4fb; color: #124178; border: 1px solid #c3d8ee; }
+html[data-theme="light"] table.data-tbl th { background: #124178; color: #ffffff; border-color: #124178; }
+html[data-theme="light"] table.data-tbl tr:nth-child(even) td { background: #f8fafd; }
+html[data-theme="light"] .progress-fill { background: linear-gradient(90deg, #124178, #d49b1a); }
+html[data-theme="light"] .mcq-fb.ok { background: #fef9c3; border: 1px solid #eab308; border-right: 4px solid #047857; color: #0f172a; }
+html[data-theme="light"] .mcq-opt { background: #f8fafd; border-color: #cbd5e1; }
+html[data-theme="light"] .mcq-opt:hover:not(:disabled) { background: #eaf2fb; border-color: #124178; }
+.hub-home-link { background: var(--blue-soft); border-color: var(--blue); color: var(--blue); text-decoration: none; }
+.hub-home-link:hover { background: var(--blue); color: #070d1a; border-color: var(--blue); }
+html[data-theme="light"] .hub-home-link { background: #eaf2fb; border-color: #124178; color: #124178; }
+html[data-theme="light"] .hub-home-link:hover { background: #124178; color: #ffffff; border-color: #124178; }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; max-width: 100%; overflow-x: hidden; }
@@ -769,6 +795,7 @@ table.data-tbl tr:nth-child(even) td { background: var(--bg-card-alt); }
       </div>
 
       <div class="header-controls">
+        <a class="ctrl-btn hub-home-link" href="./index.html">🏠 بوابة المواد</a>
         <button class="ctrl-btn" id="deviceToggleBtn" onclick="toggleDeviceMode()">💻 وضع اللابتوب</button>
         <button class="ctrl-btn" id="themeToggleBtn" onclick="toggleTheme()">☀️ الوضع النهاري</button>
       </div>
@@ -814,8 +841,8 @@ table.data-tbl tr:nth-child(even) td { background: var(--bg-card-alt); }
 
     
 // ==================== STATE & PERSISTENCE ====================
-const STORAGE_KEY_DEVICE = 'dpe321_device_mode';
-const STORAGE_KEY_THEME  = 'dpe321_theme';
+const STORAGE_KEY_DEVICE = 'zizo_hub_device';
+const STORAGE_KEY_THEME  = 'zizo_hub_theme';
 const STORAGE_KEY_DONE   = 'dpe321_completed_lecs';
 const STORAGE_KEY_MCQ    = 'dpe321_mcq_answers';
 
@@ -1687,9 +1714,18 @@ function initPWA() {
 window.addEventListener('DOMContentLoaded', () => {
   initPWA();
   const params = new URLSearchParams(window.location.search);
-  const savedTheme = params.get('theme') || localStorage.getItem(STORAGE_KEY_THEME) || 'dark';
+  const savedTheme = params.get('theme') || localStorage.getItem(STORAGE_KEY_THEME) || localStorage.getItem('dpe321_theme') || localStorage.getItem('zizo_vib_theme') || 'dark';
   setTheme(savedTheme);
-  const savedDev = params.get('mode') || localStorage.getItem(STORAGE_KEY_DEVICE);
+  const savedDev = params.get('mode') || localStorage.getItem(STORAGE_KEY_DEVICE) || localStorage.getItem('dpe321_device_mode') || localStorage.getItem('zizo_vib_device');
+  window.addEventListener('pageshow', () => {
+    setTheme(localStorage.getItem(STORAGE_KEY_THEME) || 'dark');
+    const dm = localStorage.getItem(STORAGE_KEY_DEVICE);
+    if (dm) setDeviceMode(dm, true);
+  });
+  window.addEventListener('storage', (e) => {
+    if (e.key === STORAGE_KEY_THEME && e.newValue) setTheme(e.newValue);
+    if (e.key === STORAGE_KEY_DEVICE && e.newValue) setDeviceMode(e.newValue, true);
+  });
   if (savedDev) {
     setDeviceMode(savedDev, true);
   } else {
