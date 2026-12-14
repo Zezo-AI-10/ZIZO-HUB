@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dpe321-zizo-cache-v1';
+const CACHE_NAME = 'dpe321-zizo-cache-v2';
 const PRECACHE_URLS = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon.webp'];
 
 self.addEventListener('install', (event) => {
