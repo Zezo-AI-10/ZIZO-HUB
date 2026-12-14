@@ -1,11 +1,12 @@
 {
-  "name": "DPE 321 — Theory of Metal Cutting (ZIZO)",
-  "short_name": "DPE 321 Cutting",
-  "description": "الموسوعة التفاعلية لمادة نظرية القطع المعدني DPE 321 — شروحات، محاكيات، حلول الشيتات، الميدتيرم، والـ MCQ",
+  "name": "ZIZO Engineering Hub — المواد الهندسية",
+  "short_name": "ZIZO Hub",
+  "description": "ZIZO Engineering Hub: Mechanical Vibrations (DPE 201/323) & Theory of Metal Cutting (DPE 321).",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
   "background_color": "#070d1a",
   "theme_color": "#070d1a",
   "icons": [
@@ -13,11 +14,11 @@
       "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any"
+      "purpose": "any maskable"
     },
     {
       "src": "./icon.webp",
-      "sizes": "1024x1024",
+      "sizes": "512x512",
       "type": "image/webp",
       "purpose": "any"
     }
