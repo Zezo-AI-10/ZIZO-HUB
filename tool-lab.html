@@ -315,9 +315,18 @@
               <span id="valKr" class="font-mono font-bold text-cyan-300 bg-slate-900 px-1.5 py-0.5 rounded">60°</span>
             </div>
             <input id="sliderKr" type="range" min="30" max="90" step="1" value="60" class="cad-slider" />
+          </div>
+
+          <!-- Approach Angle Ψr = 90° − κr -->
+          <div class="space-y-1 pt-1.5 border-t border-cad-border/60">
+            <div class="flex items-center justify-between text-xs">
+              <span class="text-slate-200 font-medium">Approach Angle <span class="font-mono text-amber-300">Ψr</span></span>
+              <span id="valPsi" class="font-mono font-bold text-amber-300 bg-slate-900 px-1.5 py-0.5 rounded">30°</span>
+            </div>
+            <input id="sliderPsi" type="range" min="0" max="60" step="1" value="30" class="cad-slider amber" />
             <div class="flex justify-between text-[10px] text-slate-400">
-              <span>Approach <span class="font-mono text-amber-300">Ψr = 90° − κr</span></span>
-              <span id="valPsi" class="font-mono text-amber-300 font-semibold">30°</span>
+              <span>Lead / Approach <span class="font-mono text-amber-300">Ψr = 90° − κr</span></span>
+              <span class="font-mono text-slate-500">0° → 60°</span>
             </div>
           </div>
 
@@ -1424,7 +1433,7 @@
         const view = state.activeView;
         if (view === 'Iso' || view === 'Pr') {
           add3DAngleArc(p0, eX.clone().negate(), eS, 0.72, 0x22d3ee, `κr=${state.kr}°`);
-          if (90 - state.kr >= 5) add3DAngleArc(p0, eY, eS, 0.98, 0xf59e0b, `Ψr=${90 - state.kr}°`);
+          if (90 - state.kr >= 2) add3DAngleArc(p0, eY, eS, 0.98, 0xf59e0b, `Ψr=${90 - state.kr}°`);
           add3DAngleArc(t1, eX, S(Math.cos(kr1), Math.sin(kr1), 0), 0.72, 0x10b981, `κr1=${state.kr1}°`);
         }
         if (view === 'Iso' || view === 'Po') {
@@ -1869,12 +1878,23 @@
     }
 
     function syncSlidersFromState() {
-      document.getElementById('sliderKr').value = state.kr; document.getElementById('sliderKr1').value = state.kr1;
+      document.getElementById('sliderKr').value = state.kr; document.getElementById('sliderPsi').value = 90 - state.kr;
+      document.getElementById('sliderKr1').value = state.kr1;
       document.getElementById('sliderGamma').value = state.gamma; document.getElementById('sliderAlpha').value = state.alpha;
       document.getElementById('sliderAlpha1').value = state.alpha1; document.getElementById('sliderLambda').value = state.lambda;
     }
     [['sliderKr', 'kr'], ['sliderKr1', 'kr1'], ['sliderGamma', 'gamma'], ['sliderAlpha', 'alpha'], ['sliderAlpha1', 'alpha1'], ['sliderLambda', 'lambda']].forEach(([id, key]) => {
-      document.getElementById(id).addEventListener('input', e => { state[key] = parseFloat(e.target.value); updateAll(); });
+      document.getElementById(id).addEventListener('input', e => {
+        state[key] = parseFloat(e.target.value);
+        if (key === 'kr') document.getElementById('sliderPsi').value = 90 - state.kr;
+        updateAll();
+      });
+    });
+    document.getElementById('sliderPsi').addEventListener('input', e => {
+      const psi = parseFloat(e.target.value);
+      state.kr = 90 - psi;
+      document.getElementById('sliderKr').value = state.kr;
+      updateAll();
     });
 
     const presets = {
