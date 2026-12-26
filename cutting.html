@@ -821,6 +821,7 @@ table.data-tbl tr:nth-child(even) td { background: var(--bg-card-alt); }
     <button class="m-bottom-btn" data-target="MCQ_BANK" onclick="selectView('MCQ_BANK')"><span>🧠</span><span>بنك MCQ</span></button>
     <button class="m-bottom-btn" data-target="MIDTERM" onclick="selectView('MIDTERM')"><span>📝</span><span>الميدتيرم</span></button>
     <button class="m-bottom-btn" data-target="CHEATSHEET" onclick="selectView('CHEATSHEET')"><span>📐</span><span>القوانين</span></button>
+    <a class="m-bottom-btn" href="./tool-lab.html" style="text-decoration:none;color:inherit;"><span>🔬</span><span>مختبر تفاعلي 3D</span></a>
   </nav>
 
   <script>
@@ -945,6 +946,8 @@ function renderSidebar() {
     </button>`;
     mobHtml += `<button class="m-pill ${isAct?'active':''}" onclick="selectView('${e.id}')">${e.label}</button>`;
   });
+  html += `<a class="nav-btn" href="./tool-lab.html" style="text-decoration:none;"><span>🔬 مختبر تفاعلي 3D</span><span class="nav-badge">3D</span></a>`;
+  mobHtml += `<a class="m-pill" href="./tool-lab.html" style="text-decoration:none;">🔬 مختبر تفاعلي 3D</a>`;
   nav.innerHTML = html;
   mob.innerHTML = mobHtml;
 

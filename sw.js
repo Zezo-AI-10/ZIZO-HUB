@@ -1,8 +1,9 @@
-const CACHE_NAME = 'zizo-hub-cache-v5';
+const CACHE_NAME = 'zizo-hub-cache-v6';
 const PRECACHE_URLS = [
   './',
   './index.html',
   './cutting.html',
+  './tool-lab.html',
   './vibration.html',
   './manifest.webmanifest',
   './icon.svg',
